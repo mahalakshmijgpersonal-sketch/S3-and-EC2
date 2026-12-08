@@ -43,7 +43,6 @@ Connect to your Instance:
 • Use the key pair you downloaded earlier to connect.
 
 # Output
-<img width="1606" height="820" alt="image" src="https://github.com/user-attachments/assets/f95422fc-2c70-4f23-b964-7c13cb9be515" />
 
 
 <img width="1607" height="815" alt="image" src="https://github.com/user-attachments/assets/b098c3e4-27aa-483a-93ae-f6fffa82a984" />
